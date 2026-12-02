@@ -29,13 +29,13 @@
 
 /* Begin PBXFileReference section */
 		1604FA2D1FDC64CCA0513108 /* VibePulse.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VibePulse.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		755C09AE30AC646C00C6CA0D /* SpotifyiOS.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = SpotifyiOS.xcframework; path = "../../../../../../Volumes/SSD 1TB/Downloads/ios-sdk-5.0.1/SpotifyiOS.xcframework"; sourceTree = "<group>"; };
+		755C09AE30AC646C00C6CA0D /* SpotifyiOS.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = SpotifyiOS.xcframework; path = Frameworks/SpotifyiOS.xcframework; sourceTree = "<group>"; };
 		75B769FA30A351B300714295 /* inter_variablefont_opsz_wght.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = inter_variablefont_opsz_wght.ttf; sourceTree = "<group>"; };
 		75B76A0230A3521C00714295 /* manrope_variablefont_wght.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = manrope_variablefont_wght.ttf; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		FEF877E5D1684D4A72F0EDE7 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+		FEF877E5D1684D4A72F0EDE7 /* Exceptions for "iosApp" folder in "iosApp" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
@@ -48,21 +48,13 @@
 		3ED039E2708580E668C94111 /* iosApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				FEF877E5D1684D4A72F0EDE7 /* PBXFileSystemSynchronizedBuildFileExceptionSet */,
-			);
-			explicitFileTypes = {
-			};
-			explicitFolders = (
+				FEF877E5D1684D4A72F0EDE7 /* Exceptions for "iosApp" folder in "iosApp" target */,
 			);
 			path = iosApp;
 			sourceTree = "<group>";
 		};
 		CF954B14668EB38370E1FA4B /* Configuration */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			explicitFileTypes = {
-			};
-			explicitFolders = (
-			);
 			path = Configuration;
 			sourceTree = "<group>";
 		};
